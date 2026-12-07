@@ -1140,7 +1140,7 @@
                     </div>
                 </div>
                 <a class="tel" href="tel:+491732377229">+49 173 2377229</a>
-                <a href="mailto:pascal.siegl@htp-tel.de" style="display:inline-block;margin-top:12px;overflow-wrap:anywhere">pascal.siegl@htp-tel.de</a>
+                <a href="mailto:info@promulcher.de" style="display:inline-block;margin-top:12px;overflow-wrap:anywhere">info@promulcher.de</a>
             </div>
             <form id="fm">
                 <h3>Kurz anfragen</h3>
@@ -1182,7 +1182,7 @@
     document.getElementById('fm').addEventListener('submit', e => {
         e.preventDefault();
         const d = new FormData(e.target);
-        location.href = 'mailto:pascal.siegl@htp-tel.de?subject=' + encodeURIComponent('Anfrage Flächenpflege') + '&body=' + encodeURIComponent(`Name: ${d.get('n')}\nKontakt: ${d.get('k')}\nFläche: ${d.get('f')}`)
+        location.href = 'mailto:info@promulcher.de?subject=' + encodeURIComponent('Anfrage Flächenpflege') + '&body=' + encodeURIComponent(`Name: ${d.get('n')}\nKontakt: ${d.get('k')}\nFläche: ${d.get('f')}`)
     });
     </script>
 </body>
